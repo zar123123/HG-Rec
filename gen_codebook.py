@@ -76,7 +76,7 @@ if __name__ == "__main__":
     data_loader = DataLoader(data, 
                              num_workers = args.num_workers,
                              batch_size = 64,
-                             shuffle = True,
+                             shuffle = False,
                              pin_memory = True)
     
     all_indices = []
